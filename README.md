@@ -2,7 +2,7 @@
 
 Lightweight, privacy-first, open-source Linux productivity apps inspired by the best everyday features of macOS and Windows.
 
-**Native Python + GTK 3 / Rofi · Zero Electron · Zero telemetry · MIT licensed · Ready-to-install `.deb`s**
+**Native Python + GTK 3 / Rofi · Zero Electron · Zero telemetry · MIT licensed · Built in India 🇮🇳**
 
 🌐 **Showcase & Downloads:** [srvdevil.github.io](https://srvdevil.github.io)
 
